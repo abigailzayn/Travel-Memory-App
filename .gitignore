@@ -1,0 +1,12 @@
+# Local Codex and package-manager state
+.agents/
+.pnpm-store/
+
+# The application has its own ignore file; keep these root rules explicit for
+# Git hosts and tools that evaluate the repository as a whole.
+web/.env*
+web/node_modules/
+web/.next/
+web/out/
+web/coverage/
+web/.vercel/

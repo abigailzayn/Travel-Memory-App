@@ -1,0 +1,8 @@
+⨯ Another next dev server is already running.
+
+- Local:        http://localhost:3000
+- PID:          1860
+- Dir:          C:\Users\abeth\Documents\Travel Memory App\web
+- Log:          .next\dev\logs\next-development.log
+
+Run taskkill /PID 1860 /F to stop it.

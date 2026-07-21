@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="600" viewBox="0 0 2400 600" role="img" aria-labelledby="title desc">
+  <title id="title">Wish You Were</title>
+  <desc id="desc">Wish You Were wordmark with a coral four-point diamond icon.</desc>
+  <g transform="translate(220 300)" fill="#EA765D">
+    <path d="M0-118C12-51 51-12 118 0C51 12 12 51 0 118C-12 51-51 12-118 0C-51-12-12-51 0-118Z"/>
+  </g>
+  <text x="410" y="378" fill="#17352E" font-family="Georgia, 'Times New Roman', serif" font-size="220" font-weight="700" letter-spacing="-8">Wish You Were</text>
+</svg>
